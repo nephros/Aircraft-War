@@ -21,3 +21,6 @@ build*/
 # vim tmp file
 *.swp
 .clickable
+moc_*cpp
+qrc_*cpp
+Makefile
